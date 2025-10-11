@@ -1,8 +1,7 @@
-while True:
-    numero = float(input("Digite un número: "))
-
-    if numero > 0:
+numero = float(input("Digite un número: "))
+if numero > 0:
         print("El numero es positivo")
-    elif numero < 0:
+elif numero < 0:
         print("El numero es negativo")
-    else: print("El numero es cero")
+else: print("El numero es cero")
+    
